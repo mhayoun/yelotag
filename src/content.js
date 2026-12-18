@@ -63,7 +63,7 @@ export const content = {
         sites: [
             {name: "Zdakah.com", url: "https://www.zdakah.com", category: "CrownFunding", image:"/images/zdakah.png"},
             {name: "mercaz-zmicha.com", url: "https://mercaz-zmicha.com", category: "Children Center", image:"/images/mercazi.png"},
-            {name: "henne-five (בתהליך)", url: "https://henne-five.vercel.app/", category: "Evenements", image:"/images/henne.png"},
+            {name: "henne-five (בתהליך)", url: "https://henne-five.vercel.app/", category: "Events", image:"/images/henne.png"},
             {name: "CompBuilder.com (בתהליך)", url: "https://unsteadfast-dionna-poignantly.ngrok-free.dev", category: "System Modeling", image:"/images/CompBuilder.png"},
             {name: "asado-catering (בתהליך)", url: "https://asado-catering.vercel.app/", category: "Catering", image:"/images/asado.png"},
             {name: "memo4unix.com", url: "http://yelotag.com/memo", category: "Technology", image:"/images/memo.png"},
@@ -73,13 +73,15 @@ export const content = {
             {name: "moadon-omer", url: "https://moadon-omer.vercel.app/", category: "Country Club", image:"/images/moadon-omer.png"},
             {name: "ramatefal", url: "https://ramatefal.vercel.app/", category: "Country Club", image:"/images/ramatefal.png"},
             {name: "mercazi.org", url: "https://www.mercazi.org", category: "Education", image:"/images/mercazi.png"},
-            {name: "produits-casher", url: "https://produits-casher.vercel.app/", category: "products", image:"/images/produits-casher.png"},
-            {name: "marrakech555", url: "https://marrakech555.vercel.app/", category: "evenements", image:"/images/marrakech555.png"},
-            {name: "marrakech-daf", url: "https://daf-marrakech.vercel.app/", category: "evenements", image:"/images/daf-nehita.png"},
-            {name: "trend-tape", url: "https://trend-tape.vercel.app/", category: "stocks", image:"/images/trend-tape.png"},
+            {name: "produits-casher", url: "https://produits-casher.vercel.app/", category: "Products", image:"/images/produits-casher.png"},
+            {name: "marrakech555", url: "https://marrakech555.vercel.app/", category: "Events", image:"/images/marrakech555.png"},
+            {name: "marrakech-daf", url: "https://daf-marrakech.vercel.app/", category: "Events", image:"/images/daf-nehita.png"},
+            {name: "trend-tape", url: "https://trend-tape.vercel.app/", category: "Stocks", image:"/images/trend-tape.png"},
             {name: "catering-bklick", url: "https://catering-bklick.vercel.app/", category: "Catering", image:"/images/catering.png"},
             {name: "Rav Avishay Taharani Chlita", url: "https://rav-avishay-taharani.vercel.app/", category: "Education", image:"/images/ravTaharani.png"},
-            {name: "Asher Hayoun", url: "https://asherhayoun.com", category: "מוזיקה", image:"/images/asherhayoun.png"},
+            {name: "Asher Hayoun", url: "https://asherhayoun.com", category: "Music", image:"/images/asherhayoun.png"},
+            {name: "simha-quiz.com", url: "https://simha-quiz.com", category: "Events", image:"/images/simha-quiz-fr.png"},
+            {name: "media-keep.com", url: "https://media-keep.com", category: "Application", image:"/images/media-keep-en.png"},
         ]
     },
     he: {
@@ -163,6 +165,8 @@ export const content = {
             {name: "catering-bklick", url: "https://catering-bklick.vercel.app/", category: "קייטרינג", image:"/images/catering.png"},
             {name: "רב אבישי טהרני שליטה", url: "https://rav-avishay-taharani.vercel.app/", category: "חינוך", image:"/images/ravTaharani.png"},
             {name: "אשר חיון", url: "https://asherhayoun.com", category: "מוזיקה", image:"/images/asherhayoun.png"},
+            {name: "simha-quiz.com", url: "https://simha-quiz.com", category: "אירועים", image:"/images/simha-quiz.png"},
+            {name: "media-keep.com", url: "https://media-keep.com", category: "אפליקציה", image:"/images/media-keep.png"},
         ]
     }
 };
